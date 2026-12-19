@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Xevious
+Comment=Xevious (1982 Namco Arcade) recreated in Rust
+Exec=xevious
+Icon=xevious
+Categories=Game;ArcadeGame;
+Terminal=false

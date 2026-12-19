@@ -1,0 +1,13 @@
+[package]
+name = "xevious"
+version = "0.1.0"
+edition = "2024"
+description = "Xevious (1982 Namco Arcade) faithful native cross-platform Rust recreation"
+
+[dependencies]
+winit = "0.30"
+softbuffer = "0.4"
+cpal = "0.15"
+
+[profile.release]
+strip = "symbols"
